@@ -1,0 +1,44 @@
+# 🌍 Plataforma de Viagens - Sistema de Gestão de Ofertas e Usuários
+
+Este projeto é uma API RESTful voltada para facilitar a experiência de viagem dos usuários em diferentes cidades. A plataforma permite que usuários comuns se cadastrem, façam login, gerenciem seus cartões, milhas, saldo e interajam com ofertas de pacotes, passagens, hospedagens e aluguel de veículos.
+
+---
+
+## 🚀 Funcionalidades Principais
+
+- Cadastro de usuários comuns
+- Autenticação via login
+- Área do usuário com serviços personalizados:
+  - Adição de saldo
+  - Cadastro de cartão
+  - Adição, compra e venda de milhas
+  - Aluguel de veículos
+  - Reserva de hotéis
+  - Visualização de ofertas
+- Gerenciamento de ofertas por tipo e cidade
+- Registro de transações de compra e venda
+
+---
+
+## 🧱 Estrutura de Classes
+
+A arquitetura do sistema foi modelada com foco em modularidade e escalabilidade. Abaixo está o diagrama de classes que representa a estrutura atual do projeto:
+
+[![](https://mermaid.ink/img/pako:eNqFVu1uozgUfRWENFKqbao2TegEVZUQQS0SCSgkVbWKhG7BSawFnDUQ7U63P1bzCPNIfbE12CYmzHTzB3zuh8-9Pr7kTY9JgnRTj1MoihmGHYVsk3_5otmeFYaOFizdhe0GlrfJGxctSKGELaEZaG-bXGO_32JIoCgp0HVRAcVkcCEMKdnhPET0iGM0aBazlS-NQBHIgIo_NVMTSJsBFyVQf4toCcVP3d43ucI31Kz1i-u51tIJJWOb0yMipk970L6xzNKbM22y8zRezf88hwAR5eWxeO9UphKsZG1jKxYW4URd5SRDkt1hq1pQBjgVQL1fVKB8D32CvQ0-DWR9W4frj3-Xrq85mvOychbhx3dfZjyv9nPGzfoT2pWyuzgAWhJU1E1jx3xvsyWQB2Ek_MylkUtAGjOc7htbQqrXVBIoIE2IAiq9sU5ia6uBBMeY5EDDOm5whJTQNvriXCSc3SBuHo1O6peL81zzhtngzzLppyLZgbYevD7mxCuTTkeUJ-h_fCCtdkCfEY6rlPzKiSLW7iPQJ1Ki9Je7YdaTFH87XTEpW7Vhw-E_D60WTG2PaAJCPc5i5c6sGbt3M0dbOI8fP2zXP4m-6ZXsd15liBIOCugVWLWYQgfEeVHissJxi9Qii2r5dPyY1H4CHuMoVoFGcC2kSIJX3LLjHTqpu8QHErVtW7EVDxDmBBUxVSg26lFDD7CDDOUlEdGBXEuiOIEERSxPiXMJJlBTyGstqcgWZx3qJzaS_v09atoLJVPhg7gmtj8PllY0d70nK-TQs7OYdZHAsv2VEz271qMzl1AYnlaWt35cO1707Lj22vM5-OSHgTPjTmfE2kI_52YtV5ZIFrgv_GXmLp4cdylgyVJOqqXjWUxdC2vOVOczg_IpGg4fenPe1KoCel6dMS5cziPVbPVANTWKYvTKRkonuk3X9TnbUL1JpsaacOyT8qXOcF6yRu1Yli4XMXQOpCgq3DW2sXJ_AdQ2RSim1hwR3jLR9nwCRawQI1zLvDsBFBJyJPZdemXol_qO4kQ3t5AW6FJnKmAfBLbWG21s9HKP2PdDN9lrAvSPjc6OmwUdIP-dkEw3S1qxMEqq3V4uqgO7E0j8VWk9mrFpkyovddMwbowmh26-6X_p5u3V17uRMb2djIzx3XRsjJj1b90cTq4nV7fGaHw9nn69mRrX0_dL_Vuz7c3VxLi7uTbuxsZkMh6NpywCJbgkdC7-LtWP9_8A4U0Qag?type=png)](https://mermaid.live/edit#pako:eNqFVu1uozgUfRWENFKqbao2TegEVZUQQS0SCSgkVbWKhG7BSawFnDUQ7U63P1bzCPNIfbE12CYmzHTzB3zuh8-9Pr7kTY9JgnRTj1MoihmGHYVsk3_5otmeFYaOFizdhe0GlrfJGxctSKGELaEZaG-bXGO_32JIoCgp0HVRAcVkcCEMKdnhPET0iGM0aBazlS-NQBHIgIo_NVMTSJsBFyVQf4toCcVP3d43ucI31Kz1i-u51tIJJWOb0yMipk970L6xzNKbM22y8zRezf88hwAR5eWxeO9UphKsZG1jKxYW4URd5SRDkt1hq1pQBjgVQL1fVKB8D32CvQ0-DWR9W4frj3-Xrq85mvOychbhx3dfZjyv9nPGzfoT2pWyuzgAWhJU1E1jx3xvsyWQB2Ek_MylkUtAGjOc7htbQqrXVBIoIE2IAiq9sU5ia6uBBMeY5EDDOm5whJTQNvriXCSc3SBuHo1O6peL81zzhtngzzLppyLZgbYevD7mxCuTTkeUJ-h_fCCtdkCfEY6rlPzKiSLW7iPQJ1Ki9Je7YdaTFH87XTEpW7Vhw-E_D60WTG2PaAJCPc5i5c6sGbt3M0dbOI8fP2zXP4m-6ZXsd15liBIOCugVWLWYQgfEeVHissJxi9Qii2r5dPyY1H4CHuMoVoFGcC2kSIJX3LLjHTqpu8QHErVtW7EVDxDmBBUxVSg26lFDD7CDDOUlEdGBXEuiOIEERSxPiXMJJlBTyGstqcgWZx3qJzaS_v09atoLJVPhg7gmtj8PllY0d70nK-TQs7OYdZHAsv2VEz271qMzl1AYnlaWt35cO1707Lj22vM5-OSHgTPjTmfE2kI_52YtV5ZIFrgv_GXmLp4cdylgyVJOqqXjWUxdC2vOVOczg_IpGg4fenPe1KoCel6dMS5cziPVbPVANTWKYvTKRkonuk3X9TnbUL1JpsaacOyT8qXOcF6yRu1Yli4XMXQOpCgq3DW2sXJ_AdQ2RSim1hwR3jLR9nwCRawQI1zLvDsBFBJyJPZdemXol_qO4kQ3t5AW6FJnKmAfBLbWG21s9HKP2PdDN9lrAvSPjc6OmwUdIP-dkEw3S1qxMEqq3V4uqgO7E0j8VWk9mrFpkyovddMwbowmh26-6X_p5u3V17uRMb2djIzx3XRsjJj1b90cTq4nV7fGaHw9nn69mRrX0_dL_Vuz7c3VxLi7uTbuxsZkMh6NpywCJbgkdC7-LtWP9_8A4U0Qag)
+
+---
+
+## 🛠 Tecnologias sugeridas
+
+- Java com Spring Boot ou Python com FastAPI
+- JWT para autenticação
+- PostgreSQL ou MongoDB para persistência
+- Swagger para documentação da API
+- Docker para containerização
+
+---
+
+## 📬 Contato
+
+Projeto idealizado por **EDILENO** com foco em otimizar a jornada de usuários em suas viagens.  
+Para
